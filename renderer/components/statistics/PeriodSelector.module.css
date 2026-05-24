@@ -1,0 +1,118 @@
+.container {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  
+  animation-delay: 200ms;
+  
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+}
+
+.periods {
+  display: flex;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.period {
+  flex: 1;
+  min-width: 240px;
+}
+
+.periodLabel {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dateInputs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.dateInput {
+  flex: 1;
+  font-size: 0.85rem;
+  padding: 8px 10px;
+  color-scheme: dark;
+}
+
+.dash {
+  color: var(--text-tertiary);
+}
+
+.compareBtn {
+  padding: 10px 24px;
+  background: var(--accent-500);
+  color: white;
+  font-weight: 600;
+  font-size: 0.85rem;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition);
+  margin-bottom: var(--space-md);
+}
+
+.compareBtn:hover:not(:disabled) {
+  background: var(--accent-400);
+  transform: translateY(-1px);
+}
+
+.compareBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.result {
+  border-top: 1px solid var(--border-subtle);
+  padding-top: var(--space-md);
+  
+}
+
+.resultRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+
+.resultLabel {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.resultValue {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.resultDiff {
+  margin-top: var(--space-sm);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.positive {
+  background: var(--positive-bg);
+  color: var(--positive);
+}
+
+.negative {
+  background: var(--negative-bg);
+  color: var(--negative);
+}
