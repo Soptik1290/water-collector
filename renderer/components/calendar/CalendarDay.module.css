@@ -1,0 +1,77 @@
+.day {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 8px 4px;
+  min-height: 72px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  transition: all var(--transition);
+  cursor: pointer;
+  gap: 4px;
+}
+
+.day:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-default);
+  transform: scale(1.03);
+}
+
+.currentMonth {
+  color: var(--text-primary);
+}
+
+.otherMonth {
+  color: var(--text-tertiary);
+  opacity: 0.4;
+}
+
+.today {
+  border-color: var(--accent-400) !important;
+  box-shadow: var(--shadow-glow);
+}
+
+.dayNumber {
+  font-weight: 500;
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+.today .dayNumber {
+  color: var(--accent-300);
+  font-weight: 700;
+}
+
+.amount {
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: var(--accent-200);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* Rainfall intensity backgrounds */
+.rainLight {
+  background: var(--rain-light);
+}
+
+.rainModerate {
+  background: var(--rain-moderate);
+}
+
+.rainHeavy {
+  background: var(--rain-heavy);
+}
+
+.rainExtreme {
+  background: var(--rain-extreme);
+}
+
+.rainLight:hover,
+.rainModerate:hover,
+.rainHeavy:hover,
+.rainExtreme:hover {
+  filter: brightness(1.15);
+}
