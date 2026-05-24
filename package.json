@@ -1,0 +1,36 @@
+{
+  "private": true,
+  "name": "water-collector",
+  "description": "Sběrač srážek - Aplikace pro sledování množství srážek",
+  "version": "1.0.0",
+  "author": "Soptik1290",
+  "type": "module",
+  "main": "app/main.js",
+  "scripts": {
+    "dev": "nextron",
+    "build": "nextron build",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "date-fns": "^4.1.0",
+    "electron-serve": "^3.0.0",
+    "electron-store": "^11.0.2",
+    "framer-motion": "^12.40.0",
+    "lucide-react": "^0.511.0",
+    "recharts": "^2.15.0",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^20.11.16",
+    "@types/react": "^19.2.14",
+    "electron": "^41.0.3",
+    "electron-builder": "^26.8.1",
+    "next": "^16.2.1",
+    "nextron": "^10.0.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "typescript": "^5.9.3"
+  }
+}

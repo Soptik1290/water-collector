@@ -1,0 +1,24 @@
+appId: com.watercollector.app
+productName: Sběrač srážek
+copyright: Copyright © 2026
+directories:
+  output: dist
+  buildResources: resources
+files:
+  - from: .
+    filter:
+      - package.json
+      - app
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: resources/icon.png
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  installerLanguages:
+    - cs
+  language: 1029
+publish: null
